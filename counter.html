@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding: 0;
+            box-sizing:border-box;
+            font-family:arial, sans-serif;
+
+        }
+        body{
+            height:100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: white;
+            flex-direction: column;
+
+        }
+        body>div{
+            text-align: center;
+
+        }
+        h1{
+            margin-bottom:20x;
+            color:gray;
+
+        }
+        h2{
+            display:flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        button{
+            padding: 12px 24px;
+            border:none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: hold;
+            cursor: poiner;
+            transition: 0.3s ease;
+            color:white;
+
+        }
+        .btn{
+            padding:12px 24px;
+            border:none;
+            border-radius: 8px;
+            font-size: 1.rem;
+            font-weight: hold;
+            cursor: pointer;
+            transition: 0.3s ease ;
+            color:white;
+
+        }
+        button:nth-child(3){
+            background: teal;
+
+        }
+        button:first-child{
+            background: #28a745;
+
+        }
+        button:first-child:hover{
+            background: #218838;
+
+        }
+        button:first-child(2){
+            background: #ffc107;
+            color:black;
+
+        }
+        button:nth-child(2):hower{
+            background: yellow;
+
+        }
+        button:last-child{
+            background: pink;
+
+        }
+        button:last-child:hover{
+            background-color: red;
+
+        }
+
+    </style>
+</head>
+<body>
+    <h1>counter app</h1>
+    <h2 id="countid">0</h2>
+
+        <div>
+        <button onclick="inc()">+</button>
+        <button onclick="reset()">RESET</button>
+        <button onclick="dec()" style="background-color:aqua;padding:12px 24px;">-</button>
+        </div>
+
+        <script>
+            let count=0;
+
+            function update(){
+                document.getElementById("countid").innerText= count;
+
+            }
+            function inc(){
+                //count +=1
+                count++;
+                updateI()
+        
+        
+            }
+
+            function reset(){
+                count =0;
+                update()
+            }
+            
+        </script>
+    
+</body>
+</h
